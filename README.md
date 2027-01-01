@@ -11,9 +11,9 @@
 
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" width="400" align="right" alt="Computador iuriCode" />
 
-<a href="https://github.com/flourineV"><img align="left" height="112" width="112" alt="LTV" src="https://raw.githubusercontent.com/flourineV/FlourineV/main/images/ltv.png" /></a>
-<a href="https://github.com/flourineV"><img align="left" height="112" width="112" alt="UIT" src="https://raw.githubusercontent.com/flourineV/FlourineV/main/images/uit.png" /></a>
-<a href="https://github.com/flourineV"><img align="left" height="112" width="112" alt="NAB" src="https://raw.githubusercontent.com/flourineV/FlourineV/main/images/nab.png" /></a>
+<a href="https://github.com/flourineV"><img align="left" height="112" width="112" alt="LTV" src="https://github.com/flourineV/FlourineV/blob/main/images/ltv.png?raw=true" /></a>
+<a href="https://github.com/flourineV"><img align="left" height="112" width="112" alt="UIT" src="https://github.com/flourineV/FlourineV/blob/main/images/uit.png?raw=true" /></a>
+<a href="https://github.com/flourineV"><img align="left" height="112" width="112" alt="NAB" src="https://github.com/flourineV/FlourineV/blob/main/images/nab.png?raw=true" /></a>
 <br clear="left" />
 
 <ul>
